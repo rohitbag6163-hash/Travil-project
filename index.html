@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Project</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <section id="top-header">
+        <div class="container-fluid">
+            <div class="d-flex justify-content-between align-items-center">
+                <div
+                    class="d-flex justify-content-sm-between justify-content-center align-items-center row-gap-1 column-gap-4 flex-wrap">
+                    <div class="mail d-flex justify-content-center align-items-center gap-2">
+                        <span><i class="bi bi-envelope"></i></span>
+                        <p>info@example.com</p>
+                    </div>
+                    <div class="d-flex justify-content-center align-items-center gap-2">
+                        <span><i class="bi bi-geo-alt"></i></span>
+                        <p>132, Tic St, Wingston, New York 12401</p>
+                    </div>
+                </div>
+                <ul class="media d-sm-flex align-items-center gap-3 d-none">
+                    <li><i class="bi bi-facebook"></i></li>
+                    <li><i class="bi bi-instagram"></i></li>
+                    <li><i class="bi bi-twitter"></i></li>
+                    <li><i class="bi bi-linkedin"></i></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <header id="head" class="px-2 px-sm-3 px-lg-4">
+        <div class="container-fluid p-0">
+
+                <nav class="d-flex justify-content-between align-items-center navbar navbar-expand-lg p-3 p-lg-0">
+                    
+                    <div class="logo">
+                        <img src="./img/black-logo.svg" alt="logo">
+                    </div>
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <ul class="mt-4 mt-lg-0 justify-content-center gap-4 nav-menu collapse navbar-collapse" id="navbarSupportedContent">
+                        
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" id="dropdownMenuLink" data-bs-toggle="dropdown">Home</a>
+
+                            <div class="dropdown-menu">
+                                <div class="dropdown-item" href="#">Action</div>
+                                <div class="dropdown-item" href="#">Another action</div>
+                                <div class="dropdown-item" href="#">Something else here</div>
+                                <div class="dropdown-item" href="#">Action</div>
+                                <div class="dropdown-item" href="#">Another action</div>
+                                <div class="dropdown-item" href="#">Something else here</div>
+                            </div>
+
+                        </li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" id="dropdownMenuLink" data-bs-toggle="dropdown">Tour</a>
+
+                            <div class="dropdown-menu">
+                                <div class="dropdown-item">Tour list 1</div>
+                                <div class="dropdown-item">Tour list 2</div>
+                                <div class="dropdown-item">Tour list 3</div>
+                                <div class="dropdown-item">Tour list 4</div>
+                                <div class="dropdown-item">Tour list 5</div>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" id="dropdownMenuLink"
+                                data-bs-toggle="dropdown">Destinations</a>
+
+                            <div class="dropdown-menu">
+                                <div class="dropdown-item">Destinations 1</div>
+                                <div class="dropdown-item">Destinations 2</div>
+                                <div class="dropdown-item">Destinations 3</div>
+                                <div class="dropdown-item">Destinations 4</div>
+                                <div class="dropdown-item">Destinations 5</div>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" id="dropdownMenuLink"
+                                data-bs-toggle="dropdown">Pages</a>
+
+                            <div class="dropdown-menu">
+                                <div class="dropdown-item">Pages 1</div>
+                                <div class="dropdown-item">Pages 2</div>
+                                <div class="dropdown-item">Pages 3</div>
+                                <div class="dropdown-item">Pages 4</div>
+                                <div class="dropdown-item">Pages 5</div>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" id="dropdownMenuLink" data-bs-toggle="dropdown">News</a>
+
+                            <div class="dropdown-menu">
+                                <div class="dropdown-item">News 1</div>
+                                <div class="dropdown-item">News 2</div>
+                                <div class="dropdown-item">News 3</div>
+                                <div class="dropdown-item">News 4</div>
+                                <div class="dropdown-item">News 5</div>
+                            </div>
+                        </li>
+                        <li><a href="#">Contact</a></li>
+                        <li id="nav-search" class="d-none d-lg-block"><i class="bi bi-search"></i></li>
+                        <div class="search-box">
+                            <input type="text" placeholder="Search .....">
+                            <i class="bi bi-search"></i>
+                            <i class="bi bi-x-lg cancle d-none d-lg-block"></i>
+                        </div>
+                    </ul>
+                    <a href="" class="nav-button">Explore Now <span><i class="bi bi-arrow-right"></i></span></a>
+                </nav>
+        </div>
+    </header>
+    <section id="hero">
+        <div class="hero-content overflow-hidden">
+            <div class="hero-img">
+            </div>
+            <div class="hero-text">
+                <p>Tour & Travel Agency</p>
+                <h1><span id="underline">Explore</span> The<br>Global World</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quo, accusantium. Lorem, ipsum dolor.</p>
+                <a href="" class="nav-button">Explore Now <span><i class="bi bi-arrow-right"></i></span></a>
+            </div>
+        </div>
+    </section>
+    <section id="trending-destinations" class="py-5">
+        <div class="container">
+            <div
+                class="trending-destinations-heading d-flex justify-content-lg-between justify-content-center align-items-center flex-wrap py-4 overflow-hidden">
+                <div class="" data-aos="fade-up">
+                    <p class="sub-heading text-center text-lg-start">Trending Destinations</p>
+                    <h2 class="main-heading text-center text-lg-start">Trendy Travel Locations</h2>
+                </div>
+                <a href="#" class="button-style mt-4 mt-lg-0" data-aos="fade-up">
+                    <p>Explore More</p><span><i class="bi bi-arrow-right-circle-fill"></i></span>
+                </a>
+            </div>
+            <div class="row mt-5 row-gap-4 overflow-hidden">
+                <div class="col-xl-4 col-md-6" data-aos="zoom-in">
+                    <div class="location">
+                        <img src="./img/01.jpg" alt="locations" class="img-fluid">
+                        <p class="location-name">Istanbul, Turkey</p>
+                        <div class="view-more">
+                            <span><i class="bi bi-arrow-up-right"></i></span>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-xl-4 col-md-6" data-aos="zoom-in">
+                    <div class="location">
+                        <img src="./img/02.jpg" alt="locations" class="img-fluid">
+                        <p class="location-name">Kyoto, Japan</p>
+                        <div class="view-more">
+                            <span><i class="bi bi-arrow-up-right"></i></span>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-xl-4 col-md-6" data-aos="zoom-in">
+                    <div class="location">
+                        <img src="./img/03.jpg" alt="locations" class="img-fluid">
+                        <p class="location-name">Cusco, Peru</p>
+                        <div class="view-more">
+                            <span><i class="bi bi-arrow-up-right"></i></span>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-xl-4 col-md-6" data-aos="zoom-in">
+                    <div class="location">
+                        <img src="./img/04 (1).jpg" alt="locations" class="img-fluid">
+                        <p class="location-name">Vienna, Australia</p>
+                        <div class="view-more">
+                            <span><i class="bi bi-arrow-up-right"></i></span>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-xl-4 col-md-6" data-aos="zoom-in">
+                    <div class="location">
+                        <img src="./img/05.jpg" alt="locations" class="img-fluid">
+                        <p class="location-name">Lisbon, Portugal</p>
+                        <div class="view-more">
+                            <span><i class="bi bi-arrow-up-right"></i></span>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-xl-4 col-md-6" data-aos="zoom-in">
+                    <div class="location">
+                        <img src="./img/06.jpg" alt="locations" class="img-fluid">
+                        <p class="location-name">Zagreb, Croatia</p>
+                        <div class="view-more">
+                            <span><i class="bi bi-arrow-up-right"></i></span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About Travil Agency -->
+    <section id="travil-agency" class="py-5">
+        <div class="container">
+            <div class="row justify-content-center align-items-center row-gap-5 overflow-hidden">
+                <div class="col-xl-5" data-aos="zoom-in">
+                    <div class="travil-agency-left-content">
+                        <img src="./img/03 (1).jpg" alt="travil-agency-view" class="img-fluid">
+                        <div class="floating-text">
+                            <strong>29+</strong>
+                            <p>YEARS OF EXPERIENCE</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-7 px-xl-5" data-aos="fade-up">
+                    <div class="travil-agency-right-content">
+                        <div class="travil-agency-header">
+                            <p class="sub-heading">About Travil Agency</p>
+                            <h2 class="main-heading">Our Journey Memorable Adventures Worldwide</h2>
+                            <p>We offer carefully curated destinations and tours that capture the true essence of
+                                location, ensuring you experience. Our attraction pass save you more than buying
+                                individual tickets for your tour package system.</p>
+                        </div>
+                        <div class="quotation">
+                            <p>“Etiam ac tortor id purus commodo vulputate. Vestibulum porttitor erat felis and sed
+                                vehicula tortor malesuada gravida”</p>
+                        </div>
+                        <div class="row row-gap-2 justify-content-center align-items-center">
+                            <div class="col-md-6">
+                                <ul class="check-list">
+                                    <li><span><i class="bi bi-check2-circle"></i></span>
+                                        <p>Trusted, Local Travel Experts</p>
+                                    </li>
+                                    <li><span><i class="bi bi-check2-circle"></i></span>
+                                        <p>Real-Time Itinerary Updates</p>
+                                    </li>
+                                    <li><span><i class="bi bi-check2-circle"></i></span>
+                                        <p>Flexible, Hassle-Free Bookings</p>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <ul class="check-list">
+                                    <li><span><i class="bi bi-check2-circle"></i></span>
+                                        <p>Trusted, Local Travel Experts</p>
+                                    </li>
+                                    <li><span><i class="bi bi-check2-circle"></i></span>
+                                        <p>Real-Time Itinerary Updates</p>
+                                    </li>
+                                    <li><span><i class="bi bi-check2-circle"></i></span>
+                                        <p>Flexible, Hassle-Free Bookings</p>
+                                    </li>
+                                </ul>
+                            </div>
+
+                        </div>
+                        <div
+                            class="users d-flex justify-content-xl-start justify-content-center align-items-center gap-4 flex-wrap">
+                            <a href="#" class="button-style">
+                                <p>More About Travil</p><span><i class="bi bi-arrow-right-circle-fill"></i></span>
+                            </a>
+                            <img src="./img/group.png" alt="group">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="partners d-flex flex-column align-items-center gap-5 py-5 overflow-hidden">
+                <p class="partners-heading" data-aos="fade-up">Join Hands with Our Trusted Partners to Discover Exclusive Travel
+                    Experiences,<br> Unmatched Comfort, and Seamless Journeys Worldwide</p>
+
+
+                <div class="swiper mySwiper" data-aos="fade-up">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="./img/01.png" alt="" class="img-fluid">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="./img/02.png" alt="" class="img-fluid">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="./img/03.png" alt="" class="img-fluid">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="./img/04.png" alt="" class="img-fluid">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="./img/05.png" alt="" class="img-fluid">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="./img/06.png" alt="" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Featured Places -->
+    <section id="featured-places" class="py-5">
+        <div class="container overflow-hidden">
+            <div class="featured-places-heading d-flex flex-column justify-content-center align-items-center" data-aos="fade-up">
+                <p class="sub-heading">Featured Places</p>
+                <h2 class="main-heading">Amazing Tour Places</h2>
+                <p>Our attraction passes save you more than buying individual tickets for your tour
+                    <br> package system. Our attraction passes save you more than.
+                </p>
+            </div>
+            <div class="row row-gap-4 py-5 overflow-hidden">
+                <div class="col-xl-3 col-md-6" data-aos="zoom-in">
+                    <div class="featured-places-card">
+                        <img src="./img/c1.jpg" alt="place" class="img-fluid">
+                        <div class="location-information p-4">
+                            <div class="location-info-price">
+                                <p class="place-name">AUSTRALIA</p>
+                                <h3>Island Peak Climbing</h3>
+                                <p class="price">From <span>$376</span> <del>$999</del></p>
+                            </div>
+                            <ul class="time">
+                                <li><span><i class="bi bi-calendar"></i></span>
+                                    <p>3 Days / 2 Night</p>
+                                </li>
+                                <li><span><i class="bi bi-flag"></i></span>
+                                    <p>3 Countries</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-6" data-aos="zoom-in">
+                    <div class="featured-places-card">
+                        <img src="./img/c2.jpg" alt="place" class="img-fluid">
+                        <div class="location-information p-4">
+                            <div class="location-info-price">
+                                <p class="place-name">LOS ANGLES</p>
+                                <h3>Ocean on the Maldive</h3>
+                                <p class="price">From <span>$995</span> <del>$1999</del></p>
+                            </div>
+                            <ul class="time">
+                                <li><span><i class="bi bi-calendar"></i></span>
+                                    <p>4 Days / 5 Night</p>
+                                </li>
+                                <li><span><i class="bi bi-flag"></i></span>
+                                    <p>3 Countries</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-6" data-aos="zoom-in">
+                    <div class="featured-places-card">
+                        <img src="./img/c3.jpg" alt="place" class="img-fluid">
+                        <div class="location-information p-4">
+                            <div class="location-info-price">
+                                <p class="place-name">LONDON</p>
+                                <h3>Short around Pokhara</h3>
+                                <p class="price">From <span>$574</span> <del>$949</del></p>
+                            </div>
+                            <ul class="time">
+                                <li><span><i class="bi bi-calendar"></i></span>
+                                    <p>6 Days / 7 Night</p>
+                                </li>
+                                <li><span><i class="bi bi-flag"></i></span>
+                                    <p>4 Countries</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-6" data-aos="zoom-in">
+                    <div class="featured-places-card">
+                        <img src="./img/c4.jpg" alt="place" class="img-fluid">
+                        <div class="location-information p-4">
+                            <div class="location-info-price">
+                                <p class="place-name">BANGLADESH</p>
+                                <h3>Langtang Valley Trekking</h3>
+                                <p class="price">From <span>$678</span> <del>$872</del></p>
+                            </div>
+                            <ul class="time">
+                                <li><span><i class="bi bi-calendar"></i></span>
+                                    <p>2 Days / 3 Night</p>
+                                </li>
+                                <li><span><i class="bi bi-flag"></i></span>
+                                    <p>5 Countries</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-6" data-aos="zoom-in">
+                    <div class="featured-places-card">
+                        <img src="./img/c5.jpg" alt="place" class="img-fluid">
+                        <div class="location-information p-4">
+                            <div class="location-info-price">
+                                <p class="place-name">WASINGTON</p>
+                                <h3>France Eiffel Tower</h3>
+                                <p class="price">From <span>$473</span> <del>$599</del></p>
+                            </div>
+                            <ul class="time">
+                                <li><span><i class="bi bi-calendar"></i></span>
+                                    <p>5 Days / 6 Night</p>
+                                </li>
+                                <li><span><i class="bi bi-flag"></i></span>
+                                    <p>2 Countries</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-6" data-aos="zoom-in">
+                    <div class="featured-places-card">
+                        <img src="./img/c6.jpg" alt="place" class="img-fluid">
+                        <div class="location-information p-4">
+                            <div class="location-info-price">
+                                <p class="place-name">AMERICA</p>
+                                <h3>Gananoque Islands</h3>
+                                <p class="price">From <span>$345</span> <del>$673</del></p>
+                            </div>
+                            <ul class="time">
+                                <li><span><i class="bi bi-calendar"></i></span>
+                                    <p>8 Days / 9 Night</p>
+                                </li>
+                                <li><span><i class="bi bi-flag"></i></span>
+                                    <p>5 Countries</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-6" data-aos="zoom-in">
+                    <div class="featured-places-card">
+                        <img src="./img/c7.jpg" alt="place" class="img-fluid">
+                        <div class="location-information p-4">
+                            <div class="location-info-price">
+                                <p class="place-name">FRANCE</p>
+                                <h3>Paradise, Places</h3>
+                                <p class="price">From <span>$270</span> <del>$499</del></p>
+                            </div>
+                            <ul class="time">
+                                <li><span><i class="bi bi-calendar"></i></span>
+                                    <p>3 Weeks</p>
+                                </li>
+                                <li><span><i class="bi bi-flag"></i></span>
+                                    <p>3 Countries</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-6" data-aos="zoom-in">
+                    <div class="featured-places-card">
+                        <img src="./img/c8.jpg" alt="place" class="img-fluid">
+                        <div class="location-information p-4">
+                            <div class="location-info-price">
+                                <p class="place-name">DHAKA</p>
+                                <h3>Moscow Red City Land</h3>
+                                <p class="price">From <span>$678</span> <del>$879</del></p>
+                            </div>
+                            <ul class="time">
+                                <li><span><i class="bi bi-calendar"></i></span>
+                                    <p>6 Days / 7 Night</p>
+                                </li>
+                                <li><span><i class="bi bi-flag"></i></span>
+                                    <p>2 Countries</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weekly Travelling -->
+    <section id="weekly-travelling">
+        <div class="container">
+            <div class="row row-gap-4 overflow-hidden">
+                <div class="col-xl-5" data-aos="fade-down">
+                    <div class="weekly-travelling-left-content">
+                        <p class="sub-heading">Discover Weekly Travelling</p>
+                        <h2 class="main-heading">Hot deals on select expedition departures</h2>
+                        <p>Curated destinations and tours that capture the true
+                            essence of location, ensuring you experience. Our
+                            attraction pass save you more.</p>
+                        <a href="#" class="button-style">
+                            <p>Explore More</p><span><i class="bi bi-arrow-right-circle-fill"></i></span>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-xl-7" data-aos="zoom-in">
+                    <div class="swiper placeSlider">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="weekly-travelling-card">
+                                    <img src="./img/d1.jpg" alt="img" class="img-fluid">
+                                    <div class="weekly-travelling-card-content">
+                                        <p class="price">From <span>$678</span> <del>$879</del></p>
+                                        <strong>Uncover Vibrant Culture and History in Lisbon, Portugal</strong>
+                                        <div class="location-address"><i class="bi bi-geo-alt"></i>
+                                            <p>132, Tic St, Wingston, New York 12401</p>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="time mt-0"><span><i class="bi bi-calendar"></i></span>
+                                                <p>8 Days / 9 Night</p>
+                                            </div>
+                                            <ul class="rating">
+                                                <li><i class="bi bi-star-fill"></i></li>
+                                                <li><i class="bi bi-star-fill"></i></li>
+                                                <li><i class="bi bi-star-fill"></i></li>
+                                                <li><i class="bi bi-star-fill"></i></li>
+                                                <li><i class="bi bi-star"></i></li>
+                                                <li class="text-black">(56)</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="weekly-travelling-card">
+                                    <img src="./img/d2.jpg" alt="img" class="img-fluid">
+                                    <div class="weekly-travelling-card-content">
+                                        <p class="price">From <span>$678</span> <del>$879</del></p>
+                                        <strong>Uncover Vibrant Culture and History in Lisbon, Portugal</strong>
+                                        <div class="location-address"><i class="bi bi-geo-alt"></i>
+                                            <p>132, Tic St, Wingston, New York 12401</p>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="time mt-0"><span><i class="bi bi-calendar"></i></span>
+                                                <p>8 Days / 9 Night</p>
+                                            </div>
+                                            <ul class="rating">
+                                                <li><i class="bi bi-star-fill"></i></li>
+                                                <li><i class="bi bi-star-fill"></i></li>
+                                                <li><i class="bi bi-star-fill"></i></li>
+                                                <li><i class="bi bi-star-fill"></i></li>
+                                                <li><i class="bi bi-star"></i></li>
+                                                <li class="text-black">(56)</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="weekly-travelling-card">
+                                    <img src="./img/d3.jpg" alt="img" class="img-fluid">
+                                    <div class="weekly-travelling-card-content">
+                                        <p class="price">From <span>$678</span> <del>$879</del></p>
+                                        <strong>Uncover Vibrant Culture and History in Lisbon, Portugal</strong>
+                                        <div class="location-address"><i class="bi bi-geo-alt"></i>
+                                            <p>132, Tic St, Wingston, New York 12401</p>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="time mt-0"><span><i class="bi bi-calendar"></i></span>
+                                                <p>8 Days / 9 Night</p>
+                                            </div>
+                                            <ul class="rating">
+                                                <li><i class="bi bi-star-fill"></i></li>
+                                                <li><i class="bi bi-star-fill"></i></li>
+                                                <li><i class="bi bi-star-fill"></i></li>
+                                                <li><i class="bi bi-star-fill"></i></li>
+                                                <li><i class="bi bi-star"></i></li>
+                                                <li class="text-black">(56)</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="weekly-travelling-card">
+                                    <img src="./img/01.jpg" alt="img" class="img-fluid">
+                                    <div class="weekly-travelling-card-content">
+                                        <p class="price">From <span>$678</span> <del>$879</del></p>
+                                        <strong>Uncover Vibrant Culture and History in Lisbon, Portugal</strong>
+                                        <div class="location-address"><i class="bi bi-geo-alt"></i>
+                                            <p>132, Tic St, Wingston, New York 12401</p>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="time mt-0"><span><i class="bi bi-calendar"></i></span>
+                                                <p>8 Days / 9 Night</p>
+                                            </div>
+                                            <ul class="rating">
+                                                <li><i class="bi bi-star-fill"></i></li>
+                                                <li><i class="bi bi-star-fill"></i></li>
+                                                <li><i class="bi bi-star-fill"></i></li>
+                                                <li><i class="bi bi-star-fill"></i></li>
+                                                <li><i class="bi bi-star"></i></li>
+                                                <li class="text-black">(56)</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="weekly-travelling-card">
+                                    <img src="./img/05.jpg" alt="img" class="img-fluid">
+                                    <div class="weekly-travelling-card-content">
+                                        <p class="price">From <span>$678</span> <del>$879</del></p>
+                                        <strong>Uncover Vibrant Culture and History in Lisbon, Portugal</strong>
+                                        <div class="location-address"><i class="bi bi-geo-alt"></i>
+                                            <p>132, Tic St, Wingston, New York 12401</p>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center flex-wrap">
+                                            <div class="time mt-0"><span><i class="bi bi-calendar"></i></span>
+                                                <p>8 Days / 9 Night</p>
+                                            </div>
+                                            <ul class="rating">
+                                                <li><i class="bi bi-star-fill"></i></li>
+                                                <li><i class="bi bi-star-fill"></i></li>
+                                                <li><i class="bi bi-star-fill"></i></li>
+                                                <li><i class="bi bi-star-fill"></i></li>
+                                                <li><i class="bi bi-star"></i></li>
+                                                <li class="text-black">(56)</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="marquee-slider" class="overflow-hidden">
+        <div class="swiper toleft Slider-toLeft" data-aos="fade-up">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="./img/marque.png" alt="img" class="img-fluid">
+                    <h4>Affordable Travel Deals</h4>
+                </div>
+                <div class="swiper-slide"><img src="./img/marque.png" alt="img" class="img-fluid">
+                    <h4>Expert Travel Advisors</h4>
+                </div>
+                <div class="swiper-slide"><img src="./img/marque.png" alt="img" class="img-fluid">
+                    <h4>Mobile-Friendly Platform</h4>
+                </div>
+                <div class="swiper-slide"><img src="./img/marque.png" alt="img" class="img-fluid">
+                    <h4>Eco-Friendly Travel Options</h4>
+                </div>
+                <div class="swiper-slide"><img src="./img/marque.png" alt="img" class="img-fluid">
+                    <h4>Group Booking Discounts</h4>
+                </div>
+                <div class="swiper-slide"><img src="./img/marque.png" alt="img" class="img-fluid">
+                    <h4>Real-Time Itinerary Updates</h4>
+                </div>
+            </div>
+        </div>
+        <div class="swiper toright Slider-toRight" data-aos="fade-down">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="./img/marque.png" alt="img" class="img-fluid">
+                    <h4>Exclusive Travel Packages</h4>
+                </div>
+                <div class="swiper-slide"><img src="./img/marque.png" alt="img" class="img-fluid">
+                    <h4>Local Destination Insights</h4>
+                </div>
+                <div class="swiper-slide"><img src="./img/marque.png" alt="img" class="img-fluid">
+                    <h4>Affordable Travel Deals</h4>
+                </div>
+                <div class="swiper-slide"><img src="./img/marque.png" alt="img" class="img-fluid">
+                    <h4>Verified Customer Reviews</h4>
+                </div>
+                <div class="swiper-slide"><img src="./img/marque.png" alt="img" class="img-fluid">
+                    <h4>24/7 Customer Support</h4>
+                </div>
+                <div class="swiper-slide"><img src="./img/marque.png" alt="img" class="img-fluid">
+                    <h4>Group Booking Discounts</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tours Guiding Team -->
+    <section id="tours-guiding-team" class="py-5">
+        <div class="container overflow-hidden">
+            <div class="tours-guiding-team-heading" data-aos="fade-up">
+                <p class="sub-heading">Our Team</p>
+                <h2 class="main-heading">Tours Guiding Team</h2>
+                <p>Our attraction passes save you more than buying individual tickets for your tour
+                    <br> package system. Our attraction passes save you more than.
+                </p>
+            </div>
+            <div class="row row-gap-5 padding-guiding overflow-hidden">
+                <div class="col-xl-3 col-md-6" data-aos="zoom-in">
+                    <div class="guide">
+                        <img src="./img/g1.jpg" alt="guide" class="img-fluid">
+                        <div class="guide-info">
+                            <p class="job">Tourist Guide</p>
+                            <p class="name">Michel Smith</p>
+                            <ul class="guide-contact">
+                                <li><i class="bi bi-facebook"></i></li>
+                                <li><i class="bi bi-instagram"></i></li>
+                                <li><i class="bi bi-twitter"></i></li>
+                                <li><i class="bi bi-whatsapp"></i></li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-6" data-aos="zoom-in">
+                    <div class="guide">
+                        <img src="./img/g2.jpg" alt="guide" class="img-fluid">
+                        <div class="guide-info">
+                            <p class="job">Tourist Guide</p>
+                            <p class="name">Arden Smith</p>
+                            <ul class="guide-contact">
+                                <li><i class="bi bi-facebook"></i></li>
+                                <li><i class="bi bi-instagram"></i></li>
+                                <li><i class="bi bi-twitter"></i></li>
+                                <li><i class="bi bi-whatsapp"></i></li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-6" data-aos="zoom-in">
+                    <div class="guide">
+                        <img src="./img/g3.jpg" alt="guide" class="img-fluid">
+                        <div class="guide-info">
+                            <p class="job">Tourist Guide</p>
+                            <p class="name">Clover Lilac</p>
+                            <ul class="guide-contact">
+                                <li><i class="bi bi-facebook"></i></li>
+                                <li><i class="bi bi-instagram"></i></li>
+                                <li><i class="bi bi-twitter"></i></li>
+                                <li><i class="bi bi-whatsapp"></i></li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-6" data-aos="zoom-in">
+                    <div class="guide">
+                        <img src="./img/g4.jpg" alt="guide" class="img-fluid">
+                        <div class="guide-info">
+                            <p class="job">Tourist Guide</p>
+                            <p class="name">Garrison Hale</p>
+                            <ul class="guide-contact">
+                                <li><i class="bi bi-facebook"></i></li>
+                                <li><i class="bi bi-instagram"></i></li>
+                                <li><i class="bi bi-twitter"></i></li>
+                                <li><i class="bi bi-whatsapp"></i></li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Destination -->
+    <section id="top-destination" class="py-5">
+        <div class="container overflow-hidden">
+            <div class="d-flex justify-content-between align-items-center flex-wrap" data-aos="fade-up">
+                <div class="top-destination-heading">
+                    <p class="sub-heading">Our Top Destination</p>
+                    <h2 class="main-heading mt-1">Inspiration for Future Travel</h2>
+                    <p>Our attraction passes save you more than buying individual tickets for
+                        <br> your tour package system our attraction passes.
+                    </p>
+                </div>
+                <a href="#" class="button-style mt-4 mt-lg-0">
+                    <p>Explore More</p><span><i class="bi bi-arrow-right-circle-fill"></i></span>
+                </a>
+            </div>
+            <div class="row row-gap-4 py-5 overflow-hidden">
+                <div class="col-xl-3 col-md-4 col-sm-2" data-aos="zoom-in">
+                    <div class="tour-type">
+                        <div class="tour-icon orange">
+                            <img src="./img/icon-01.svg" alt="icon" class="img-fluid">
+                        </div>
+                        <div class="tour-info">
+                            <h3 class="mb-1">Families Tour</h3>
+                            <p>5 <span>Tours - From</span> $359</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-4 col-sm-2" data-aos="zoom-in">
+                    <div class="tour-type">
+                        <div class="tour-icon pink">
+                            <img src="./img/icon-02.svg" alt="icon" class="img-fluid">
+                        </div>
+                        <div class="tour-info">
+                            <h3 class="mb-1">Young Adults</h3>
+                            <p>5 <span>Tours - From</span> $359</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-4 col-sm-2" data-aos="zoom-in">
+                    <div class="tour-type">
+                        <div class="tour-icon blue">
+                            <img src="./img/icon-3.svg" alt="icon" class="img-fluid">
+                        </div>
+                        <div class="tour-info">
+                            <h3 class="mb-1">Seniors Person</h3>
+                            <p>5 <span>Tours - From</span> $359</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-4 col-sm-2" data-aos="zoom-in">
+                    <div class="tour-type">
+                        <div class="tour-icon mint">
+                            <img src="./img/icon-4.svg" alt="icon" class="img-fluid">
+                        </div>
+                        <div class="tour-info">
+                            <h3 class="mb-1">Bike Tours</h3>
+                            <p>5 <span>Tours - From</span> $359</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-4 col-sm-2" data-aos="zoom-in">
+                    <div class="tour-type">
+                        <div class="tour-icon yellow">
+                            <img src="./img/icon-5.svg" alt="icon" class="img-fluid">
+                        </div>
+                        <div class="tour-info">
+                            <h3 class="mb-1">Night Tours</h3>
+                            <p>5 <span>Tours - From</span> $359</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-4 col-sm-2" data-aos="zoom-in">
+                    <div class="tour-type">
+                        <div class="tour-icon purple">
+                            <img src="./img/icon-6.svg" alt="icon" class="img-fluid">
+                        </div>
+                        <div class="tour-info">
+                            <h3 class="mb-1">Hiking & Trekking</h3>
+                            <p>5 <span>Tours - From</span> $359</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-4 col-sm-2" data-aos="zoom-in">
+                    <div class="tour-type">
+                        <div class="tour-icon green">
+                            <img src="./img/icon-7.svg" alt="icon" class="img-fluid">
+                        </div>
+                        <div class="tour-info">
+                            <h3 class="mb-1">Day Trips</h3>
+                            <p>5 <span>Tours - From</span> $359</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-4 col-sm-2" data-aos="zoom-in">
+                    <div class="tour-type">
+                        <div class="tour-icon red">
+                            <img src="./img/icon-8.svg" alt="icon" class="img-fluid">
+                        </div>
+                        <div class="tour-info">
+                            <h3 class="mb-1">River Cruises</h3>
+                            <p>5 <span>Tours - From</span> $359</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Special Offer -->
+            <div class="special-offer" data-aos="fade-up">
+                <div class="special-offer-content">
+                    <h4>Special Offer</h4>
+                    <h2>Grab Up To 39% Off On
+                        <wbr> Your Favorite Destination
+                    </h2>
+                    <a href="#" class="button-style mt-3">
+                        <p>Book Now</p><span><i class="bi bi-arrow-right-circle-fill"></i></span>
+                    </a>
+                </div>
+                <div class="off">
+                    <img src="./img/discount.png" alt="offer" class="img-fluid">
+                </div>
+                <div class="bag">
+                    <img src="./img/bag.png" alt="bag" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section id="testimonial" class="py-5">
+        <div class="container overflow-hidden">
+            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-3" data-aos="fade-up">
+                <div class="testimonial-heading">
+                    <p class="sub-heading">Our Testimonial</p>
+                    <h2 class="main-heading">Real Feedback from Our Happy
+                        <wbr> Travelers Worldwide
+                    </h2>
+                </div>
+                <p>Our attraction passes save you more than buying
+                    <wbr> individual tickets for your tour package system. Our
+                    <wbr> attraction passes save you.
+                </p>
+            </div>
+            <div class="swiper testimonial-slider mt-5" data-aos="zoom-in">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="card-img">
+                                <img src="./img/client-03.png" alt="person" class="img-fluid">
+                                <ul class="rating">
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                </ul>
+                            </div>
+                            <p class="testimonial-quotation">
+                                "Our family trip was amazing from start to finish! The itinerary was perfect, the guides
+                                were
+                                knowledgeable, and the service was excellent. I can't wait to book our next adventure!"
+                            </p>
+                            <div class="person">
+                                <h3>Michel John</h3><span>from New York, USA</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="card-img">
+                                <img src="./img/client-04.png" alt="person" class="img-fluid">
+                                <ul class="rating">
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                </ul>
+                            </div>
+                            <p class="testimonial-quotation">
+                                "Our family trip was amazing from start to finish! The itinerary was perfect, the guides
+                                were
+                                knowledgeable, and the service was excellent. I can't wait to book our next adventure!"
+                            </p>
+                            <div class="person">
+                                <h3>Michel John</h3><span>from New York, USA</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="card-img">
+                                <img src="./img/client-03.png" alt="person" class="img-fluid">
+                                <ul class="rating">
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                </ul>
+                            </div>
+                            <p class="testimonial-quotation">
+                                "Our family trip was amazing from start to finish! The itinerary was perfect, the guides
+                                were
+                                knowledgeable, and the service was excellent. I can't wait to book our next adventure!"
+                            </p>
+                            <div class="person">
+                                <h3>Michel John</h3><span>from New York, USA</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="card-img">
+                                <img src="./img/client-04.png" alt="person" class="img-fluid">
+                                <ul class="rating">
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                    <li><i class="bi bi-star-fill"></i></li>
+                                </ul>
+                            </div>
+                            <p class="testimonial-quotation">
+                                "Our family trip was amazing from start to finish! The itinerary was perfect, the guides
+                                were
+                                knowledgeable, and the service was excellent. I can't wait to book our next adventure!"
+                            </p>
+                            <div class="person">
+                                <h3>Michel John</h3><span>from New York, USA</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Blog & News -->
+    <section id="blog-news">
+        <div class="container overflow-hidden">
+            <div class="blog-news-heading text-center" data-aos="fade-up">
+                <p class="sub-heading">Latest Blog & News</p>
+                <h2 class="main-heading">Latest Travel Insights and
+                    <br> Destination Guides
+                </h2>
+            </div>
+            <div class="row gy-5 g-lg-5 mt-5">
+                <div class="col-xl-4" data-aos="zoom-in">
+                    <div class="blog-card">
+                        <div class="blog-card-date">
+                            <p>22</p>
+                            <p>JAN</p>
+                        </div>
+                        <img src="./img/news-11.jpg" alt="blog-img" class="img-fluid">
+                        <div class="blog-card-content">
+                            <div class="comments">
+                                <p>By <span>Admin</span></p>
+                                <p>23 <span>Comments</span></p>
+                            </div>
+                            <h2>The top 10 places to traveling in the world with your family</h2>
+                            <p>We offer carefully curated destinations and tours that capture the true essence.</p>
+                            <a href="#">
+                                <p>Continue Reading</p><span><i class="bi bi-arrow-right"></i></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-4" data-aos="zoom-in">
+                    <div class="blog-card">
+                        <div class="blog-card-date">
+                            <p>09</p>
+                            <p>MAY</p>
+                        </div>
+                        <img src="./img/news-12.jpg" alt="blog-img" class="img-fluid">
+                        <div class="blog-card-content">
+                            <div class="comments">
+                                <p>By <span>Admin</span></p>
+                                <p>23 <span>Comments</span></p>
+                            </div>
+                            <h2>The top 10 places to traveling in the world with your family</h2>
+                            <p>We offer carefully curated destinations and tours that capture the true essence.</p>
+                            <a href="#">
+                                <p>Continue Reading</p><span><i class="bi bi-arrow-right"></i></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-4" data-aos="zoom-in">
+                    <div class="blog-card">
+                        <div class="blog-card-date">
+                            <p>08</p>
+                            <p>APR</p>
+                        </div>
+                        <img src="./img/news-13.jpg" alt="blog-img" class="img-fluid">
+                        <div class="blog-card-content">
+                            <div class="comments">
+                                <p>By <span>Admin</span></p>
+                                <p>23 <span>Comments</span></p>
+                            </div>
+                            <h2>The top 10 places to traveling in the world with your family</h2>
+                            <p>We offer carefully curated destinations and tours that capture the true essence.</p>
+                            <a href="#">
+                                <p>Continue Reading</p><span><i class="bi bi-arrow-right"></i></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- img slider -->
+    <section id="img-collection" class="overflow-hidden">
+        <div class="swiper slider-img-collection" data-aos="zoom-in">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="slider-img">
+                        <img src="./img/s1.jpg" alt="img" class="img-fluid">
+                        <div class="slider-img-hover">
+                            <i class="bi bi-instagram"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slider-img">
+                        <img src="./img/s2.jpg" alt="img" class="img-fluid">
+                        <div class="slider-img-hover">
+                            <i class="bi bi-instagram"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slider-img">
+                        <img src="./img/s3.jpg" alt="img" class="img-fluid">
+                        <div class="slider-img-hover">
+                            <i class="bi bi-instagram"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slider-img">
+                        <img src="./img/s4.jpg" alt="img" class="img-fluid">
+                        <div class="slider-img-hover">
+                            <i class="bi bi-instagram"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slider-img">
+                        <img src="./img/s5.jpg" alt="img" class="img-fluid">
+                        <div class="slider-img-hover">
+                            <i class="bi bi-instagram"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slider-img">
+                        <img src="./img/s7.jpg" alt="img" class="img-fluid">
+                        <div class="slider-img-hover">
+                            <i class="bi bi-instagram"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slider-img">
+                        <img src="./img/s4.jpg" alt="img" class="img-fluid">
+                        <div class="slider-img-hover">
+                            <i class="bi bi-instagram"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section id="newsletter" class="py-5">
+        <div class="container overflow-hidden">
+            <div class="row row-gap-4 justify-content-center align-items-center" data-aos="fade-up">
+                <div class="col-xl-6">
+                    <h2 class="main-heading">Get Updated the Our Latest Newsletter</h2>
+                </div>
+                <div class="col-xl-6">
+                    <div class="newsletter-input">
+                        <input type="email" placeholder="Enter Your Email">
+                        <span>
+                            <p>Subscribe</p><i class="bi bi-search"></i>
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-5" data-aos="zoom-in">
+                <div class="col-xl-5">
+                    <div class="footer-contact">
+                        <div class="">
+                            <img src="./img/black-logo.svg" alt="img" class="img-fluid">
+                        </div>
+                        <div class="call-mail gap-3">
+                            <div class="d-flex align-items-center justify-content-center gap-3">
+                                <div class="c-m-icon">
+                                    <img src="./img/call.png" alt="call">
+                                </div>
+                                <div class="info">
+                                    <p>Call Us</p>
+                                    <p>+88 (09) 53 33 09</p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center justify-content-center gap-3">
+                                <div class="c-m-icon">
+                                    <img src="./img/mail.png" alt="mail">
+                                </div>
+                                <div class="info">
+                                    <p>Mail Us</p>
+                                    <p>info@example.com</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="device-store">
+                            <p>Your all-in-one travel app</p>
+                            <div class="store">
+                                <div class="ap-style">
+                                    <span><i class="bi bi-apple"></i></span>
+                                    <div class="">
+                                        <p>Download On The</p>
+                                        <p>Apple Store</p>
+                                    </div>
+                                </div>
+                                <div class="ap-style">
+                                    <span><i class="bi bi-google-play"></i></span>
+                                    <div class="">
+                                        <p>Download On The</p>
+                                        <p>Play Store</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <ul class="media d-flex align-items-center gap-4 mt-3">
+                                <li><i class="bi bi-facebook"></i></li>
+                                <li><i class="bi bi-instagram"></i></li>
+                                <li><i class="bi bi-twitter"></i></li>
+                                <li><i class="bi bi-linkedin"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-4 mt-3 mt-lg-0">
+                    <div class="links">
+                        <ul class="link">
+                            <p>Useful Links</p>
+                            <li>All Destination</li>
+                            <li>24/7 Support</li>
+                            <li>Our Team</li>
+                            <li>Tour Places</li>
+                            <li>Reviews</li>
+                        </ul>
+                        <ul class="link">
+                            <p>About Travil</p>
+                            <li>About Us</li>
+                            <li>Legal Notice</li>
+                            <li>Terms & Condition</li>
+                            <li>Contact Us</li>
+                            <li>Apple Store</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-xl-3">
+                    <div class="gallery">
+                        <p>Gallery</p>
+                        <div class="row row-gap-2 gx-2">
+                            <div class="col-xl-4 col-md-4 col-sm-2 col-2">
+                                <div class="gallery-img">
+                                    <img src="./img/gallery-1.jpg" alt="gallery" class="img-fluid">
+                                    <div class="gallery-img-hover">
+                                        <span><i class="bi bi-plus"></i></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4 col-md-4 col-sm-2 col-2">
+                                <div class="gallery-img">
+                                    <img src="./img/gallery-2.jpg" alt="gallery" class="img-fluid">
+                                    <div class="gallery-img-hover">
+                                        <span><i class="bi bi-plus"></i></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4 col-md-4 col-sm-2 col-2">
+                                <div class="gallery-img">
+                                    <img src="./img/gallery-3.jpg" alt="gallery" class="img-fluid">
+                                    <div class="gallery-img-hover">
+                                        <span><i class="bi bi-plus"></i></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4 col-md-4 col-sm-2 col-2">
+                                <div class="gallery-img">
+                                    <img src="./img/gallery-4.jpg" alt="gallery" class="img-fluid">
+                                    <div class="gallery-img-hover">
+                                        <span><i class="bi bi-plus"></i></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4 col-md-4 col-sm-2 col-2">
+                                <div class="gallery-img">
+                                    <img src="./img/gallery-5.jpg" alt="gallery" class="img-fluid">
+                                    <div class="gallery-img-hover">
+                                        <span><i class="bi bi-plus"></i></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4 col-md-4 col-sm-2 col-2">
+                                <div class="gallery-img">
+                                    <img src="./img/gallery-6.jpg" alt="gallery" class="img-fluid">
+                                    <div class="gallery-img-hover">
+                                        <span><i class="bi bi-plus"></i></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4 col-md-4 col-sm-2 col-2">
+                                <div class="gallery-img">
+                                    <img src="./img/gallery-7.jpg" alt="gallery" class="img-fluid">
+                                    <div class="gallery-img-hover">
+                                        <span><i class="bi bi-plus"></i></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4 col-md-4 col-sm-2 col-2">
+                                <div class="gallery-img">
+                                    <img src="./img/gallery-8.jpg" alt="gallery" class="img-fluid">
+                                    <div class="gallery-img-hover">
+                                        <span><i class="bi bi-plus"></i></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xl-4 col-md-4 col-sm-2 col-2">
+                                <div class="gallery-img">
+                                    <img src="./img/gallery-9.jpg" alt="gallery" class="img-fluid">
+                                    <div class="gallery-img-hover">
+                                        <span><i class="bi bi-plus"></i></span>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
